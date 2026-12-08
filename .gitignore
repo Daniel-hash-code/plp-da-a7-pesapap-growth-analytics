@@ -1,0 +1,9 @@
+*.db
+users.csv
+transactions.csv
+experiment.csv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
